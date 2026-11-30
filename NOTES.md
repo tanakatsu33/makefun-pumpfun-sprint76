@@ -11,7 +11,15 @@ Parameters shared by G/M: width=50 slots; each window net flow >=0.20 SOL and >=
 | Version / mode | Dev PnL SOL | DD fraction | Fills | Coins / qualifying | Round trips | Top-3 gain share | PnL without top-3 | Stress median / p10 / p90 SOL | Losers |
 |---|---:|---:|---:|---:|---:|---:|---:|---|---|
 | A G d9822f5 | -0.247810224 | 0.026103332 | 168 | 74 / 74 | 83 | 48% | -0.30 | -0.22 / -0.40 / -0.09 | 20/20 |
+| A M 6e3c9ac | -0.677321160 | 0.075465626 | 224 | 94 / 94 | 112 | 40% | -0.99 | -0.71 / -1.06 / -0.33 | 19/20 |
 
 A G fees: 0.125156932 curve + 0.018060000 transaction SOL; rejects=10, failed=4. Both guardrails met. Action SHA256 61b3fcfdfdfc68c015364eb4fb349a0037ba4d0d5c49e9506b70ad658354ba36; result ac077b26579402422ddfcfc8287d146ad5b5e755b0e995186bf2f5db7083972d. Stress figures are CLI-rounded; individual surrogate outcomes: -0.33,-0.09,-0.24,-0.33,-0.22,-0.26,-0.11,-0.14,-0.34,-0.11,-0.18,-0.35,-0.07,-0.40,-0.20,-0.30,-0.15,-0.44,-0.22,-0.05 (block index order).
+
+A M fees: 0.541488014 curve + 0.024255000 transaction SOL; rejects=9, failed=7. Both guardrails met. Action SHA256 e7dfbba026084a0200ef7972e619f26ce7607a20df9e78c6ce446e45cf5af2de; result 32c5f9f85e1b3dd56f6aade95c5a3b983076ea6e28d2bd6a35ee85e7ba067009. Stress blocks 1–20: -0.59,+0.02,-0.78,-1.20,-0.68,-0.68,-0.83,-0.92,-0.71,-1.06,-0.71,-0.27,-0.33,-0.93,-0.68,-0.51,-0.50,-0.52,-0.96,-0.74.
+
+Selection: both modes clearly negative on dev and stress. G has much better median and lower drawdown; continue with G, tighter entry filters then risk reduction, preserving an offensive graduation leg. Never select pure probes.
+
+## Revision B: G entry quality
+Change only mode back to G and three confirmation filters: per-window flow 0.20 → 0.35 SOL, wallets 7 → 9, concentration 0.38 → 0.32. All sizing and exits unchanged. Tests pending.
 
 Local grades have no transcripts/cost attached and report prize ineligible below cash, chain_warnings and fee_fallback. Process driver is not sandbox certification; grader warns local/server Node versions differ. These are evidence of losses, not profitability claims.

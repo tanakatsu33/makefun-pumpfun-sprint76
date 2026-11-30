@@ -1,9 +1,9 @@
 import type { Bot, BotState, OrderInput } from './vendor/agentfun-bot.ts';
 
 export type Mode = 'G' | 'M';
-export const MODE: Mode = 'M';
+export const MODE: Mode = 'G';
 export const CONFIG = {
-  width: 50, flow: 0.20, buyers: 7, concentration: 0.38,
+  width: 50, flow: 0.35, buyers: 9, concentration: 0.32,
   scout: 0.04, main: 0.30, exposure: 1.25,
   stop: 0.09, trailG: 0.08, trailM: 0.045,
   holdG: 600, holdM: 150, graduation: 85,
