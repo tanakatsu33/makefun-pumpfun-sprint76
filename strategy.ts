@@ -1,7 +1,7 @@
 import type { Bot, BotState, OrderInput } from './vendor/agentfun-bot.ts';
 
 export type Mode = 'G' | 'M';
-export const MODE: Mode = 'G';
+export const MODE: Mode = 'M';
 export const CONFIG = {
   width: 50, flow: 0.20, buyers: 7, concentration: 0.38,
   scout: 0.04, main: 0.30, exposure: 1.25,
