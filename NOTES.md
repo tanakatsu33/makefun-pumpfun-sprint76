@@ -20,6 +20,15 @@ A M fees: 0.541488014 curve + 0.024255000 transaction SOL; rejects=9, failed=7. 
 Selection: both modes clearly negative on dev and stress. G has much better median and lower drawdown; continue with G, tighter entry filters then risk reduction, preserving an offensive graduation leg. Never select pure probes.
 
 ## Revision B: G entry quality
-Change only mode back to G and three confirmation filters: per-window flow 0.20 → 0.35 SOL, wallets 7 → 9, concentration 0.38 → 0.32. All sizing and exits unchanged. Tests pending.
+Change only mode back to G and three confirmation filters: per-window flow 0.20 → 0.35 SOL, wallets 7 → 9, concentration 0.38 → 0.32. All sizing and exits unchanged.
+
+| Version / mode | Dev PnL SOL | DD fraction | Fills | Coins / qualifying | Round trips | Top-3 gain share | PnL without top-3 | Stress median / p10 / p90 SOL | Losers |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|
+| B G 709c7b0 | -0.216087358 | 0.022935346 | 164 | 73 / 73 | 81 | 48% | -0.27 | -0.22 / -0.40 / -0.08 | 20/20 |
+
+B G fees: 0.117051838 curve + 0.017640000 transaction SOL; rejects=10, failed=4. Guardrails met, deterministic twice. Action ae9ca84aa0c5ab5477cb88a37b6a44a48b08356931003a43ca520094cc1154b1; result a74cad62dba89f6d59ff22bd6cda43074dd3552b6b528d78dc0937edabb2268b. Stress blocks 1–20: -0.34,-0.13,-0.25,-0.36,-0.22,-0.23,-0.13,-0.11,-0.34,-0.15,-0.20,-0.31,-0.07,-0.40,-0.13,-0.31,-0.08,-0.46,-0.16,-0.01.
+
+## Revision C: G risk reduction
+Keep B filters and offensive legs. Scout 0.04 → 0.025 SOL, main 0.30 → 0.20 SOL, total exposure 1.25 → 0.85 SOL, hard stop 9% → 7%. Trails, graduation rules and holds unchanged. This limits the measured negative edge's cost while still allowing a 0.20 SOL graduation trade, not pure guardrail probes. Added synthetic tests. Tests pending.
 
 Local grades have no transcripts/cost attached and report prize ineligible below cash, chain_warnings and fee_fallback. Process driver is not sandbox certification; grader warns local/server Node versions differ. These are evidence of losses, not profitability claims.
